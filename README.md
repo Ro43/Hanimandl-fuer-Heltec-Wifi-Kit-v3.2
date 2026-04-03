@@ -10,3 +10,10 @@ Alle im Code mit VCC gekennzeichneten Pins wurden zusätzlich an 3,3, V gelegt. 
 Pin 5
 Pin 7
 Pin 41
+
+
+ Damit das Display funktioniert wurde folgender Code im Bereich bootscreen eingetragen
+  
+  pinMode(VEXT_POWER_CONTROL, OUTPUT);
+  digitalWrite(VEXT_POWER_CONTROL, LOW);
+  delay(200);
