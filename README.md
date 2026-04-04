@@ -12,9 +12,10 @@ Start Button
   Stop Button
   Vcc wird über Taster auf 4 geschaltet
   5 bleibt frei
-  
-Pin 41 wird zusätzlich an +3.3 V gelegt
 
+Dreifachschalter
+   Der gemeinsame Pol am Dreifachschalter wird direkt an +3.3 V gelegt
+   Pin 41 bleibt frei
 
  Damit das Display funktioniert wurde folgender Code im Bereich bootscreen eingetragen
   
