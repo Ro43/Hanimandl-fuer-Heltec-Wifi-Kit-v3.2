@@ -104,6 +104,10 @@
   Stop Button
   Vcc wird über Taster auf 4 geschaltet
   5 bleibt frei
+  
+  Dreifachschalter 
+  Der gemeinsame Pol am Dreifachschalter wird direkt an +3.3 V gelegt 
+  Pin 41 bleibt frei
 
   Ergänzung 
   #define VEXT_POWER_CONTROL 36
