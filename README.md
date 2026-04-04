@@ -6,10 +6,15 @@ Der Heltec Wifi Kit V3.2 ist mit neuer Pinbelegung bzw. Funktionen der Ausgänge
 Servo Steuerungspin auf Pin 1
 Buzzer auf Pin 3
 
-Alle im Code mit VCC gekennzeichneten Pins wurden zusätzlich an 3,3, V gelegt. Dies sind
-Pin 5
-Pin 7
-Pin 41
+Start Button
+  Vcc wird über Taster auf 6 geschaltet
+  7 bleibt frei
+  
+  Stop Button
+  Vcc wird über Taster auf 4 geschaltet
+  5 bleibt frei
+  
+Pin 41 wird zusätzlich an +3.3 V gelegt
 
 
  Damit das Display funktioniert wurde folgender Code im Bereich bootscreen eingetragen
