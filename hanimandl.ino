@@ -97,6 +97,14 @@
   Servo PWM auf 1 statt 33
   Buzzer auf 3 statt 2
 
+  Start Button
+  Vcc wird über Taster auf 6 geschaltet
+  7 bleibt frei
+
+  Stop Button
+  Vcc wird über Taster auf 4 geschaltet
+  5 bleibt frei
+
   Ergänzung 
   #define VEXT_POWER_CONTROL 36
 
@@ -122,7 +130,7 @@
                                 // 2 = Layout für Heltec V2 mit Schalter auf Pin 23/19/22
                                 // 3 = Layout für Heltec V3 mit komplett anderer Pinbelegung
                                 // 4 = Layout für Heltec V3.2 
-#define SERVO_ERWEITERT         // definieren, falls die Hardware mit dem alten Programmcode mit Poti aufgebaut wurde oder der Servo zu wenig fährt
+//#define SERVO_ERWEITERT         // definieren, falls die Hardware mit dem alten Programmcode mit Poti aufgebaut wurde oder der Servo zu wenig fährt
                                 // Sonst bleibt der Servo in Stop-Position einige Grad offen! Nach dem Update erst prüfen!
 #define ROTARY_SCALE 2          // in welchen Schritten springt unser Rotary Encoder. 
                                 // Beispiele: KY-040 = 2, HW-040 = 1, für Poti-Betrieb auf 1 setzen
@@ -144,7 +152,7 @@
                                 // mit 5 zusätzlich rotary debug-Infos
                                 // ACHTUNG: zu viel Serieller Output kann einen ISR-Watchdog Reset auslösen!
 //#define POTISCALE             // Poti simuliert eine Wägezelle, nur für Testbetrieb!
-#define MAXIMALGEWICHT 1000     // Maximales Gewicht
+#define MAXIMALGEWICHT 5000     // Maximales Gewicht
 
 // Ansteuerung der Waage
 #define SCALE_READS 2      // Parameter für hx711 Library. Messwert wird aus der Anzahl gemittelt
@@ -204,10 +212,10 @@ const int switch_setup_pin   = 42;
 const int vext_ctrl_pin      = 36;  // Vext control pin
 
 // Taster 
-const int button_start_vcc_pin =  7;  // <- Vcc
-const int button_start_pin     =  6;
-const int button_stop_vcc_pin  =  5;  // <- Vcc
-const int button_stop_pin      =  4;
+const int button_start_vcc_pin =  7;  // <- Vcc Wird nicht verbundne
+const int button_start_pin     =  6;  // 
+const int button_stop_vcc_pin  =  5;  // <- Vcc wird nicht verbunden
+const int button_stop_pin      =  4;  // 
 
 // Poti
 //const int poti_pin = 39;
